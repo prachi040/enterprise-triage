@@ -1,0 +1,29 @@
+# Secrets & Environment Files
+.env
+penv
+*.env
+token.json
+credentials.json
+client_secret*.json
+
+# LinkedIn Session & Browser Profiles
+.linkedin_profile/
+linkedin_state.json
+.linkedin_chrome_profile/
+candidate_profile.json
+
+# Local Runtime State & Workspaces
+*.db
+*.sqlite
+workspace/
+briefings/
+*.zip
+/outlook_mcp_server.py
+/triage_orchestrator.py
+/ARCHITECTURE_AND_INTERVIEW_GUIDE.md
+
+# Python Environments & Cache
+.venv/
+venv/
+__pycache__/
+*.pyc

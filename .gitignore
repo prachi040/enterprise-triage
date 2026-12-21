@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local credentials, sessions, and personal data
+.env
+*.env
+penv
+linkedin_state.json
+.linkedin_chrome_profile/
+candidate_profile.json
+/enterprise-triage.zip
+/enterprise-triage/diffe
